@@ -32,7 +32,7 @@
     "followers": 202,
     "following": 97,
     "created_at": "2020-01-18T13:07:44Z",
-    "updated_at": "2026-12-03T03:28:36Z",
+    "updated_at": "2026-12-08T09:27:08Z",
     "contributions": 121
   },
   {
@@ -392,7 +392,7 @@
     "followers": 20,
     "following": 28,
     "created_at": "2021-08-10T06:00:55Z",
-    "updated_at": "2026-11-29T15:36:48Z",
+    "updated_at": "2026-12-08T06:40:48Z",
     "contributions": 5
   },
   {
@@ -637,14 +637,14 @@
     "location": "Pokhara, Nepal",
     "email": null,
     "hireable": true,
-    "bio": "Mostly Hawascript!\r\n",
+    "bio": null,
     "twitter_username": "kshetritej_",
     "public_repos": 18,
     "public_gists": 8,
     "followers": 24,
-    "following": 73,
+    "following": 74,
     "created_at": "2022-11-10T15:19:09Z",
-    "updated_at": "2026-11-24T05:56:35Z",
+    "updated_at": "2026-12-08T05:49:31Z",
     "contributions": 2
   },
   {
@@ -749,7 +749,7 @@
     "twitter_username": null,
     "public_repos": 51,
     "public_gists": 0,
-    "followers": 26,
+    "followers": 25,
     "following": 22,
     "created_at": "2024-07-10T17:11:07Z",
     "updated_at": "2026-11-20T19:08:50Z",
